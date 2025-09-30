@@ -1,0 +1,6 @@
+# Core dependencies for Space Exploration Chatbot
+streamlit>=1.28.0
+nltk>=3.8.1
+
+# For better deployment compatibility
+click>=8.0.0
